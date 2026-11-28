@@ -22,7 +22,6 @@ My current focus is **LLM reinforcement learning, reliable training systems, and
 
 ## Selected projects
 
-<!-- These are the README's curated project highlights; GitHub profile pins are managed separately. -->
 <table>
   <tr>
     <td width="50%" valign="top">
